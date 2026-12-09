@@ -1,20 +1,20 @@
 {
-  "name": "markupever",
-  "package": "markupever",
-  "version": "1.0.0",
-  "title": "مكتبة markupever — مكتبة markupever للغة APL للغة APL",
-  "description": "مكتبة markupever للغة APL. كلمات عربية للغة APL تلف حزمة markupever.",
-  "entry": "markupever_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "markupever"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "markupever"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-markupever"
+ "name": "markupever",
+ "package": "markupever",
+ "version": "1.0.0",
+ "title": "مكتبة markupever للغة APL",
+ "description": "مكتبة markupever للغة APL. كلمات عربية للغة APL تلف حزمة markupever.",
+ "entry": "markupever_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "markupever"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "markupever"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-markupever"
 }
