@@ -3,7 +3,7 @@
  "package": "markupever",
  "version": "1.0.0",
  "title": "مكتبة markupever للغة APL",
- "description": "مكتبة markupever للغة APL. كلمات عربية للغة APL تلف حزمة markupever.",
+ "description": "تحليل HTML وXML بسرعة بأسماء عربية: من الملفات ومن النصوص.",
  "entry": "markupever_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
